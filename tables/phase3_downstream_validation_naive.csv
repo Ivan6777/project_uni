@@ -1,0 +1,4 @@
+stand_pool,MAE_occupancy,peak_true,peak_pred,peak_error,overload_windows_true,overload_windows_pred,IoU_overload
+C,13.971360652026263,47.0,53.0,6.0,0,1856,0.0
+D,1.8339370613538601,5.0,5.0,0.0,489,2921,0.16183986371379896
+E,2.370726737604709,4.0,7.0,3.0,16,3497,0.004575350300257364
